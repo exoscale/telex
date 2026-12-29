@@ -15,7 +15,7 @@ jobs:
           java-version: '21'
 
       - name: Install clj
-        uses: DeLaGuardo/setup-clojure@13.7.0
+        uses: DeLaGuardo/setup-clojure@13.8.0
         with:
           cli: 1.10.1.693
 
